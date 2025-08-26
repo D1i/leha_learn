@@ -1,0 +1,22 @@
+# VS/IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# build output
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+**/x64/
+**/x86/
+
+# ASP.NET temp / misc
+*.db-shm
+*.db-wal
+*.log
+
+# Rider/Resharper (на всякий)
+.idea/
+_ReSharper.*/
